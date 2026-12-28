@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "664b24cbac28243c48c17071c9dc60669438c56714f034d1309608e26490e894"
+hash = "1f44bdc31db15b3f90af9e2f457ec82cdec7b86c9362c04a9914dde90576ab0e"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
@@ -75,6 +75,16 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/deployer.pw.toml"
+hash = "c4670a77bf106b631d5eaa0338396593a2dcc725b7ff3ee43896b30485f09cc9"
+metafile = true
+
+[[files]]
+file = "mods/extra-gauges.pw.toml"
+hash = "077b420b4edb1727f8d76227ef80143c37a519e0f55de2cd1a38e59bac6b167d"
 metafile = true
 
 [[files]]
