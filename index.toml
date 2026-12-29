@@ -2,19 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "79c1c2fe97b71ef1d5c5dd85eb7af3711a1a74dc05c1ca3aeb63dcc6c8d440d6"
-
-[[files]]
-file = "config/brasssync/background.png"
-hash = "ab918f4eade8c3dd233bae1809d272d7789005f7a59861a321fb5e2ea28d1a4c"
-
-[[files]]
-file = "config/brasssync/logo.png"
-hash = "c9654598df1dda7067cee505c2582a0d8ac00ad564aab753ecefe07fdd9e3dbc"
+hash = "b355d874a16534088e84fbc6f520d01ebc6947671b699a56d68f3aadde56f6f5"
 
 [[files]]
 file = "config/brasssync/title.json"
-hash = "037222c44351086fcd820d3f2c353e770d86b1626392949ee7864c9f98c34ffa"
+hash = "82075770979c1688abf8acf2637bd4778dacb2d154978dc27f1fb6dcde3ab413"
 
 [[files]]
 file = "discs/Jasmine Leila - Brass Bells.ogg"
@@ -38,7 +30,7 @@ hash = "c0f084067cbe56bef0e17d1646cdd38070f8fd21fa7295e7784c851d1f5e72e0"
 
 [[files]]
 file = "discs/Jasmine Leila - Truce.png"
-hash = "30db2991db82298f1ea3d8dc19b3ee545abe561a8486b3b2a558068d26f23957"
+hash = "8c3288ec3ea7763392302e6e83291bfd407d233e9f95ea1f57f01061cdc0f466"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -52,11 +44,15 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "31bf4dfc7cd243f87d84482b7fb766320b3b6f17a6e118589bb7b77bee61a4f8"
+hash = "ed0b332f720df7e06eaf9dd1b3ee97ea3ebe3b83d9af27ddc1f3709d8c092072"
+
+[[files]]
+file = "mods/brasssync_splash-0.1.0.jar"
+hash = "7d18f5291d39607aa8b8a206c5d756741a3acf6ad0d3d93b109524d9b00c3dac"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "772e29f539a855007ce759bbe0f02ee32ab01f90a1311ea370459f39ac960303"
+hash = "678845d4d58d34a0354ca3801733ad94ac9c1b73f8fd216311361f55017a24e9"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
