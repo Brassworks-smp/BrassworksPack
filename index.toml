@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "1f44bdc31db15b3f90af9e2f457ec82cdec7b86c9362c04a9914dde90576ab0e"
+hash = "94142e47dc4a4e49060d97a9f497ba3c90e33547a8205cd6f60c2bffb26e96e3"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
@@ -98,8 +98,18 @@ hash = "ead771197ca804c104207b6507e53bd62eed2e060180958c35d3f9b19623fd17"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
 file = "mods/hypertube.pw.toml"
 hash = "672fe2518a1795814efc943c3e3cf8dc1b993bc7d838cc62950acfaba348c2c7"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings.pw.toml"
+hash = "382c6dcdeea7c0e58d76f4cd7876d0df3ed9300fbafc573390a2f269edeb1217"
 metafile = true
 
 [[files]]
