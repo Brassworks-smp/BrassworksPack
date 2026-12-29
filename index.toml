@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "94142e47dc4a4e49060d97a9f497ba3c90e33547a8205cd6f60c2bffb26e96e3"
+hash = "edf83594ac51ba69325a06a5c9e108072c951c3a250bdd6d9c01aca2bb4be1ee"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
