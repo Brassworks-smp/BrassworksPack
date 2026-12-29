@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/brasssync-pack.txt"
+hash = "79c1c2fe97b71ef1d5c5dd85eb7af3711a1a74dc05c1ca3aeb63dcc6c8d440d6"
+
+[[files]]
 file = "config/brasssync/background.png"
 hash = "ab918f4eade8c3dd233bae1809d272d7789005f7a59861a321fb5e2ea28d1a4c"
 
@@ -48,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "dc7a344175b26cd086cafe602c79cba3d8b5425fcc515978ecf79a2ecb258805"
+hash = "31bf4dfc7cd243f87d84482b7fb766320b3b6f17a6e118589bb7b77bee61a4f8"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
