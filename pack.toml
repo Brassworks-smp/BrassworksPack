@@ -1,12 +1,12 @@
 name = "Brassworks"
 author = "swzo"
-version = "1.0.22"
+version = "1.0.23"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3567a952ef1fe2a3347d90c0dbd8ffdfb43e9a48baea643246e7bccc74b575ff"
+hash = "85cad06445395bec077971bd65bf68e67e9d7821ea77a33762836c4aea6c057d"
 
 [versions]
 minecraft = "1.21.1"
