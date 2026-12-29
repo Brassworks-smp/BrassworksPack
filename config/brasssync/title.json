@@ -1,0 +1,11 @@
+{
+  "name": "Brassworks",
+  "news": "https://api.opnsoc.org/news/",
+  "server": { "name": "Brassworks", "address": "10.0.10.1:31847" },
+  "links": [
+    { "label": "Website", "url": "https://brassworks.opnsoc.org/" },
+    { "label": "Discord", "url": "https://discord.com/invite/nDhkgzAPR2" },
+    { "label": "Modrinth", "url": "https://modrinth.com/organization/brassworks" },
+    { "label": "Support us", "url": "https://ko-fi.com/brassworks" }
+  ]
+}
