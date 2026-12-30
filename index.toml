@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "497165511148a62a6815b0fc5cfe626b8909d8d3a6a31b9470820a37096f2310"
+hash = "0e887dd135a865254dda6079a7ffdba2b348cb74831596702a01cde250a392f8"
 
 [[files]]
 file = "config/brasssync/title.json"
@@ -49,7 +49,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "b4219b8e2ff39b654d96d0037705c66a7373a3c3b02eb6bf12cf8e6b25cab284"
+hash = "68546454c8efad63be709b25049232d3b856ae04225a800879cd02ba35bd3794"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
@@ -57,7 +57,7 @@ hash = "7d18f5291d39607aa8b8a206c5d756741a3acf6ad0d3d93b109524d9b00c3dac"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "a20cd709b3871599939c8dc183d2f4ccfd8fa64f2ac74310df6869c15a159374"
+hash = "6e3cfbb8e357e16f56fcc2f25d2f547be705141ab4ad519c6f41d36512b54f03"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
