@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "9f07c8557e8d6636d33aeec5959d505adc55ed870127069cee03be4ea0f63970"
+hash = "497165511148a62a6815b0fc5cfe626b8909d8d3a6a31b9470820a37096f2310"
 
 [[files]]
 file = "config/brasssync/title.json"
@@ -33,6 +33,11 @@ file = "discs/Jasmine Leila - Truce.png"
 hash = "8c3288ec3ea7763392302e6e83291bfd407d233e9f95ea1f57f01061cdc0f466"
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "c173e6dd236b2a0d6ba8de0c19c5a63e0075797066f6be1d39c8ae79c03b439e"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "dde18d1ec822dd7ee1d8ab8648371c179b37fe571d1e278d7472af1f8c06c74e"
 metafile = true
@@ -44,7 +49,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "27178bffc898701b2b4dd99140efa9332b00dbd8a2bcc72f2ab50cdc3e554b48"
+hash = "b4219b8e2ff39b654d96d0037705c66a7373a3c3b02eb6bf12cf8e6b25cab284"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
@@ -52,11 +57,11 @@ hash = "7d18f5291d39607aa8b8a206c5d756741a3acf6ad0d3d93b109524d9b00c3dac"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "678845d4d58d34a0354ca3801733ad94ac9c1b73f8fd216311361f55017a24e9"
+hash = "a20cd709b3871599939c8dc183d2f4ccfd8fa64f2ac74310df6869c15a159374"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
-hash = "a78848c6ac26d67796912ee383afeee32e551515d16c065694ba838ffd87d10f"
+hash = "1a5b735e99733341acadbd720569d5a0beb2966b8fdd5e7db17c6319e879b61c"
 
 [[files]]
 file = "mods/chipped.pw.toml"
@@ -189,6 +194,11 @@ hash = "cf5d87f046590b99d92096a79f6ea2f456290ba5d423c256f06674d2d10a1592"
 metafile = true
 
 [[files]]
+file = "mods/moonlight.pw.toml"
+hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "4bef9dc0e916d5ccd188fa7c6284687756c680c89380d68e7bf4a7a6d5160ded"
 metafile = true
@@ -226,6 +236,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "3b4a12f6755afbb77d32f4c6ab38fac7f1c585671a0fc2b1ce97cb087ab925fa"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
