@@ -1,0 +1,121 @@
+{
+  "keys": {
+    "key.mute_microphone": "key.keyboard.n",
+    "key.disable_voice_chat": "",
+    "key.hide_icons": "",
+    "supplementaries.keybind.quiver": "key.keyboard.h",
+    "gui.xaero_instant_waypoint": "",
+    "gui.xaero_minimap_settings": "",
+    "gui.xaero_open_settings": "",
+    "key.jade.config": "",
+    "key.jade.show_overlay": "",
+    "key.jade.toggle_liquid": "",
+    "key.jade.show_recipes": "",
+    "key.jade.show_uses": "",
+    "key.jade.narrate": "",
+    "key.socialInteractions": ""
+  },
+  "unused": [
+    "gui.xaero_waypoints_key",
+    "iris.keybind.reload",
+    "iris.keybind.toggleShaders",
+    "iris.keybind.shaderPackSelection",
+    "iris.keybind.wireframe",
+    "key.jei.copy.recipe.id",
+    "key.jei.toggleEditMode",
+    "key.spectatorOutlines",
+    "key.saveToolbarActivator",
+    "key.loadToolbarActivator",
+    "gui.xaero_quick_confirm",
+    "gui.xaero_map_zoom_in",
+    "gui.xaero_map_zoom_out",
+    "gui.xaero_world_map_server_settings",
+    "gui.xaero_minimap_server_profiles",
+    "gui.xaero_alternative_list_players",
+    "gui.xaero_reverse_entity_radar",
+    "gui.xaero_toggle_pac_chunk_claims"
+  ],
+  "shared": [
+    ["create.keyinfo.toolbelt", "create.keyinfo.alt_modifier", "create.keyinfo.toolmenu", "keyinfo.copycats.fill_copycat"],
+    ["create.keyinfo.ctrl_modifier", "key.sprint"],
+    ["create.keyinfo.shift_modifier", "key.sneak", "key.hypertube.tube_escape", "key.jade.show_details"],
+    ["key.forward", "key.ponder.ponder"],
+    ["key.pickItem", "deployer.key.value_edit_box"]
+  ],
+  "held": [
+    "key.forward", "key.left", "key.back", "key.right", "key.jump", "key.sneak", "key.sprint", "key.attack", "key.use", "key.pickItem", "key.playerlist",
+    "key.hotbar.1", "key.hotbar.2", "key.hotbar.3", "key.hotbar.4", "key.hotbar.5", "key.hotbar.6", "key.hotbar.7", "key.hotbar.8", "key.hotbar.9",
+    "create.keyinfo.alt_modifier", "create.keyinfo.ctrl_modifier", "create.keyinfo.shift_modifier", "create.keyinfo.toolmenu",
+    "keyinfo.copycats.fill_copycat", "key.hypertube.tube_escape", "key.jade.show_details", "key.ponder.ponder", "deployer.key.value_edit_box",
+    "supplementaries.keybind.quiver", "key.push_to_talk", "key.whisper"
+  ],
+  "mods": {
+    "BrassSync": {"icon": "item:create:brass_ingot"},
+    "Create": {"icon": "item:create:wrench"},
+    "Minecraft": {"icon": "item:minecraft:grass_block"},
+    "Voice Chat": {"icon": "mic"},
+    "Xaero's Minimap": {"icon": "item:minecraft:compass"},
+    "Xaero's World Map": {"icon": "item:minecraft:filled_map"},
+    "Jade": {"icon": "eye"}
+  },
+  "icons": {
+    "create.keyinfo.toolbelt": "item:create:brown_toolbox",
+    "create.keyinfo.rotate_menu": "item:create:wrench",
+    "key.brasssync_client.menu": "home",
+    "key.brasssync_client.page.quests": "scroll",
+    "key.brasssync_client.page.events": "gift",
+    "key.brasssync_client.page.shops": "cart",
+    "key.brasssync_client.page.wallet": "coin",
+    "key.brasssync_client.page.claims": "flag",
+    "key.brasssync_client.page.parties": "users",
+    "key.brasssync_client.page.friends": "heart",
+    "key.brasssync_client.page.deaths": "skull",
+    "key.brasssync_client.page.stats": "chart",
+    "key.brasssync_client.page.hints": "lightbulb",
+    "key.brasssync_client.page.keys": "keyboard",
+    "key.voice_chat": "mic",
+    "key.mute_microphone": "mute",
+    "key.disable_voice_chat": "power",
+    "key.hide_icons": "eye_off"
+  },
+  "wheels": [
+    {
+      "name": "Keys",
+      "on": "key.keyboard.r",
+      "mods": true,
+      "entries": [
+        {"mod": "BrassSync", "entries": [
+          "key.brasssync_client.menu", "key.brasssync_client.page.quests", "key.brasssync_client.page.wallet", "key.brasssync_client.page.shops",
+          "key.brasssync_client.page.claims",
+          {"name": "People", "icon": "users", "entries": ["key.brasssync_client.page.friends", "key.brasssync_client.page.parties"]},
+          {"name": "More", "icon": "more", "entries": [
+            "key.brasssync_client.page.events", "key.brasssync_client.page.deaths", "key.brasssync_client.page.stats", "key.brasssync_client.page.hints",
+            "key.brasssync_client.page.settings", "key.brasssync_client.page.keys", "key.brasssync_client.notice"]}
+        ]},
+        {"mod": "Create", "entries": ["create.keyinfo.toolbelt", "create.keyinfo.rotate_menu"]},
+        {"mod": "Xaero's World Map", "name": "Map", "entries": ["gui.xaero_open_map", "gui.xaero_toggle_dimension", "gui.xaero_open_settings"]},
+        {"mod": "Xaero's Minimap", "name": "Minimap", "entries": [
+          "gui.xaero_toggle_map",
+          {"name": "Size", "icon": "zoom_in", "entries": ["gui.xaero_zoom_in", "gui.xaero_zoom_out", "gui.xaero_enlarge_map"]},
+          {"name": "Shows", "icon": "layers", "entries": [
+            "gui.xaero_toggle_grid", "gui.xaero_toggle_light_overlay", "gui.xaero_toggle_slime", "gui.xaero_toggle_manual_cave_mode", "gui.xaero_toggle_map_waypoints"]},
+          {"name": "Players", "icon": "target", "entries": ["gui.xaero_toggle_entity_radar", "gui.xaero_toggle_tracked_players_on_map", "gui.xaero_toggle_tracked_players_in_world"]},
+          "gui.xaero_minimap_settings"
+        ]},
+        {"name": "Waypoints", "icon": "marker", "entries": [
+          "gui.xaero_new_waypoint", "gui.xaero_instant_waypoint", "key.brasssync_client.page.waypoints", "gui.xaero_toggle_waypoints",
+          "gui.xaero_switch_waypoint_set", "gui.xaero_display_all_sets"]},
+        {"mod": "Voice Chat", "entries": [
+          "key.voice_chat", "key.mute_microphone", "key.voice_chat_group", "key.voice_chat_adjust_volumes", "key.disable_voice_chat", "key.hide_icons",
+          "key.voice_chat_toggle_recording", "key.voice_chat_settings"]},
+        {"mod": "Jade", "entries": ["key.jade.show_overlay", "key.jade.toggle_liquid", "key.jade.show_recipes", "key.jade.show_uses", "key.jade.narrate", "key.jade.config"]},
+        {"mod": "Minecraft", "entries": [
+          {"name": "Camera", "icon": "camera", "entries": ["key.togglePerspective", "key.smoothCamera", "key.screenshot", "key.fullscreen"]},
+          {"name": "Items", "icon": "chest", "entries": ["key.inventory", "key.swapOffhand", "key.drop"]},
+          {"name": "Chat", "icon": "chat", "entries": ["key.chat", "key.command", "key.socialInteractions"]},
+          "key.advancements"
+        ]}
+      ]
+    }
+  ]
+}
