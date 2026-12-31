@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "4f3bf5ec60a00309ebabff5db23988e51326c62986579376648722e0f53217ef"
+hash = "989e2e78e20053890f21593eef0061d5b45d51bbfbf53fe28b68a43a1818d324"
 
 [[files]]
 file = "config/brasssync/keys.json"
@@ -53,7 +53,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "b0f61073f026ecf510c906f62fd886ef2e508d8f4544218faedc0609bc9bf469"
+hash = "fb06e0808a846884f9a142977dbf1ebefc881110f0d1c015e3c3300fa7bf2223"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
