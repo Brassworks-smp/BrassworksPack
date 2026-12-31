@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "e3ed65cecab00d9a979fd3d5c1179cbc88e5343d5c56e5bf352f83050a33ff95"
+hash = "1d912c00a83c8a55c9a7f4ec0fb15879f667eeab734b7663e3099c40a8741d8b"
 
 [[files]]
 file = "config/brasssync/keys.json"
@@ -63,7 +63,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "e54ab1d1de495016d5d308138c9950a4cab08334729ae16401f21258239e6e60"
+hash = "10099b88fefe1c8d96ac616199754655aa8928cea7494ce6dd608fedce0960fa"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
@@ -71,11 +71,11 @@ hash = "78534c78ab2eb2a820c4e44eaf1bfa882de92b7503ae339808c2406f965ba7ea"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "ff7e2711f50a80f431b3f61d6a1034b7628c89ce427ef737cd9f63561add10e2"
+hash = "34da6012c62d3a17e2149f1765b8c222c860c6929793c5eb4b9979740a70885e"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
-hash = "08520f6d40130689ac49ed0d81a9f3c52245d659ccc3d90b37ff9ca2f6068608"
+hash = "bbb86ed4d82db1ac223f20a9e3ab91b2078860409064c3ae19b64127f708b3bc"
 
 [[files]]
 file = "mods/chipped.pw.toml"
@@ -105,6 +105,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+metafile = true
+
+[[files]]
+file = "mods/create-design-n-decor.pw.toml"
+hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
 
 [[files]]
