@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "989e2e78e20053890f21593eef0061d5b45d51bbfbf53fe28b68a43a1818d324"
+hash = "14a559d6240f957737ea8ce5e08a348f2e913b31feee7a7a42f4717ce5478dbb"
 
 [[files]]
 file = "config/brasssync/keys.json"
@@ -52,8 +52,18 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
+metafile = true
+
+[[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
+metafile = true
+
+[[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "fb06e0808a846884f9a142977dbf1ebefc881110f0d1c015e3c3300fa7bf2223"
+hash = "2d98764de6f2e159f21a82c4ca83505ee3076a35f79eecc3b1aa9b58fc2dc6dd"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
@@ -61,11 +71,11 @@ hash = "78534c78ab2eb2a820c4e44eaf1bfa882de92b7503ae339808c2406f965ba7ea"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "15ed0b9f3799db18e76aa4b1c13bfc49ee0152932f29ec4983b844a6cff4edd4"
+hash = "313d1f72df9e075cd5808ea35931024e5aa2962850546b996bac246fafce25fe"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
-hash = "1a5b735e99733341acadbd720569d5a0beb2966b8fdd5e7db17c6319e879b61c"
+hash = "bbb86ed4d82db1ac223f20a9e3ab91b2078860409064c3ae19b64127f708b3bc"
 
 [[files]]
 file = "mods/chipped.pw.toml"
@@ -75,6 +85,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "4892513825f87217b6cc3f4d3ec4dcd3965b96dede8cc10d6578c4769102ae8e"
+metafile = true
+
+[[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
 
 [[files]]
@@ -118,6 +133,11 @@ hash = "3cf5c899fd967be701272b413207fe27bb360304085d7b27656dac17109f526e"
 metafile = true
 
 [[files]]
+file = "mods/create-pattern-schematics.pw.toml"
+hash = "faddfa6807d11014c93bbfd8e543e8843e6d44e53f70d54e0b7e3e95766d2021"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -125,6 +145,16 @@ metafile = true
 [[files]]
 file = "mods/deployer.pw.toml"
 hash = "c4670a77bf106b631d5eaa0338396593a2dcc725b7ff3ee43896b30485f09cc9"
+metafile = true
+
+[[files]]
+file = "mods/enderscape.pw.toml"
+hash = "dee101b4695257c023df362ae0e99f9ed7ca0f43bf943016f398e301b1678be4"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "2c88d3eceb7be9c5964ca32c24612ca08d7326b4cb06104e98d56efa777de640"
 metafile = true
 
 [[files]]
@@ -238,6 +268,11 @@ hash = "3b4a12f6755afbb77d32f4c6ab38fac7f1c585671a0fc2b1ce97cb087ab925fa"
 metafile = true
 
 [[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
@@ -253,6 +288,11 @@ hash = "be1ac9fe5e8e36cf4f51f859fb31eb6c017d8031d09f5b15e922c8ee6691febd"
 metafile = true
 
 [[files]]
+file = "mods/trimmed.pw.toml"
+hash = "28db7535fae8c33b5547fefefdd88ead89c7edd7c1f330a5f370dca76e6706c9"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "0bafb4ef7fe5261260137e56d270582c96c6c7c4324909484046ffab30e995e0"
 metafile = true
@@ -260,6 +300,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "6501171d973db2c6b428f95d09a07ec780e12ac9a576b3355fa13b094d5e6247"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]
