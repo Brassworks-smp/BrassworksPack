@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/brasssync-pack.txt"
-hash = "4d18d088805a2376047683e0844a26c9dfde7dcc38a4be43867c0e8fb03ebfda"
+hash = "1c6b28c726b741d48e1f9442fd25418de4e42c49e3184e8462cd9fe8eabf4cb0"
 
 [[files]]
 file = "config/brasssync/keys.json"
@@ -63,19 +63,19 @@ metafile = true
 
 [[files]]
 file = "mods/brasssync_client-0.1.0.jar"
-hash = "6b3a509641803f56d87fb39490fc81f0d0daf33fa8966b70316793b8ce390d38"
+hash = "b61766e3940088400a93f15a7ed6830a5856da887c2f18d69082e85b87d27240"
 
 [[files]]
 file = "mods/brasssync_splash-0.1.0.jar"
-hash = "78534c78ab2eb2a820c4e44eaf1bfa882de92b7503ae339808c2406f965ba7ea"
+hash = "5d866828b35fc721ca2aecd872aac7c4c83fd0c3bf2873f6b037b49187447074"
 
 [[files]]
 file = "mods/brassworks_core-0.1.0.jar"
-hash = "bd6486e62eb27ce1fa315edd9b1987a04886ec6e3f4307d57d8668ac1cf95c07"
+hash = "d64522a7a8f42f64839b6a44465ffbe8cfa9fda5ede7c1dc8e9e0646d8a18622"
 
 [[files]]
 file = "mods/brassworks_early-0.1.0.jar"
-hash = "bbb86ed4d82db1ac223f20a9e3ab91b2078860409064c3ae19b64127f708b3bc"
+hash = "7f5b419580f1153fc54600527fbb18a9239ec9137b3df7614f2f3e81d9dbcb94"
 
 [[files]]
 file = "mods/chipped.pw.toml"
@@ -203,8 +203,13 @@ hash = "9d95105545ff7bddda2db211b36618d86cb47438ee7f3ba4935ce6aa04f4c783"
 metafile = true
 
 [[files]]
+file = "mods/jade-addons-forge.pw.toml"
+hash = "595f58e2725e510b178ed94ef1ae7d214beb1cd1acdc31f2f3093d1ccf8d9ff3"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
-hash = "4e28274a0499d617e86138bbc528eebf1da30f11c162bb3cb298a3724aea14db"
+hash = "051da8bebc5fe29be121b58483a0a0fddf83270ce9a2e25d7a3556d6d1b0a9ab"
 metafile = true
 
 [[files]]
